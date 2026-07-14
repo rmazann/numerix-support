@@ -1,0 +1,7 @@
+title: Numerix Support
+description: Privacy and support information for Numerix.
+url: https://rmazann.github.io
+baseurl: /numerix-support
+repository: rmazann/numerix-support
+theme: jekyll-theme-minimal
+plugins: []
