@@ -3,29 +3,33 @@ layout: default
 title: Privacy Policy
 ---
 
-# Numerix Privacy Policy
+# Numbro Privacy Policy
 
-Effective: July 11, 2026
+Effective: July 22, 2026
 
-Numerix is designed to work without a Numerix account, advertising, or a developer-operated server.
+Numbro is designed to work without a Numbro account or a developer-operated server. The app contains optional advertising provided by Google AdMob.
 
 ## Information stored on your device
 
-Numerix stores your local best score on your device. If a Game Center score cannot be submitted immediately, Numerix may also keep the highest pending score snapshot on your device until submission succeeds. Removing the app removes this local app data, subject to normal device backup behavior controlled by Apple.
+Numbro stores your local best score on your device. If a Game Center score cannot be submitted immediately, Numbro may also keep the highest pending score snapshot on your device until submission succeeds. Removing the app removes this local app data, subject to normal device backup behavior controlled by Apple.
 
 ## Game Center
 
-Game Center is an optional Apple service used for authentication, leaderboard display, and score submission. When you use it, Apple processes your Game Center player information and score under Apple's terms and privacy policy. Numerix can display Game Center player names, avatars, and leaderboard scores in the app, but does not copy that information to a developer-operated server.
+Game Center is an optional Apple service used for authentication, leaderboard display, and score submission. When you use it, Apple processes your Game Center player information and score under Apple's terms and privacy policy. Numbro can display Game Center player names, avatars, and leaderboard scores in the app, but does not copy that information to a developer-operated server.
 
 Single-player gameplay remains available when Game Center is signed out or unavailable.
 
-## Tracking, advertising, and analytics
+## Advertising and consent
 
-Numerix does not contain advertising or third-party analytics SDKs. It does not track you across apps or websites and does not sell personal information.
+Numbro uses the Google Mobile Ads SDK to show interstitial ads after certain Game Over navigation choices and rewarded ads that can grant a continue or an extra hint. It also uses Google's User Messaging Platform to request and store advertising privacy choices where required.
+
+Google states that its mobile ads SDK may process information such as IP-address-derived general location, product interactions, diagnostic information, and device or account identifiers for advertising, measurement, personalization, app functionality, and fraud prevention. The exact processing depends on your region, device settings, consent choices, and the ad that is served. See [Google's Mobile Ads SDK data disclosure](https://developers.google.com/admob/ios/privacy/data-disclosure) and [Google's privacy policy](https://policies.google.com/privacy).
+
+Numbro disables Google's publisher first-party identifier and does not request Apple's App Tracking Transparency permission. Numbro does not operate its own advertising profile or sell personal information. Where Google requires a privacy-options entry point, you can reopen it from Numbro Settings.
 
 ## Device permissions
 
-Numerix does not request access to your camera, microphone, location, contacts, photos, calendar, or health data.
+Numbro does not request access to your camera, microphone, precise location, contacts, photos, calendar, or health data.
 
 ## Support requests
 
@@ -33,4 +37,4 @@ If you voluntarily open a support issue, GitHub processes the information you su
 
 ## Changes and contact
 
-Material changes to Numerix data behavior will be reflected in this policy before the related app update is released. For questions or requests, use the [Numerix support page](../support/).
+Material changes to Numbro data behavior will be reflected in this policy before the related app update is released. For questions or requests, use the [Numbro support page](../support/).

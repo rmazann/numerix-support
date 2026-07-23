@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Numerix Support
+title: Numbro Support
 ---
 
-# Numerix Support
+# Numbro Support
 
-Numerix is a fast number-memory game for iPhone and iPad.
+Numbro is a fast number-memory game for iPhone and iPad.
 
 - [Get support](./support/)
 - [Read the Privacy Policy](./privacy/)
