@@ -1,16 +1,16 @@
-name: Numerix support request
-description: Report a problem with Numerix without including sensitive information.
+name: Numbro support request
+description: Report a problem with Numbro without including sensitive information.
 title: "[Support]: "
 labels:
   - support
 body:
   - type: markdown
     attributes:
-      value: Thanks for helping improve Numerix. This issue is public; do not include passwords, authentication codes, or other sensitive information.
+      value: Thanks for helping improve Numbro. This issue is public; do not include passwords, authentication codes, or other sensitive information.
   - type: input
     id: app-version
     attributes:
-      label: Numerix version and build
+      label: Numbro version and build
       placeholder: 1.0 (1)
     validations:
       required: true
