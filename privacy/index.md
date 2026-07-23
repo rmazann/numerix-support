@@ -25,7 +25,11 @@ Numbro uses the Google Mobile Ads SDK to show interstitial ads after certain Gam
 
 Google states that its mobile ads SDK may process information such as IP-address-derived general location, product interactions, diagnostic information, and device or account identifiers for advertising, measurement, personalization, app functionality, and fraud prevention. The exact processing depends on your region, device settings, consent choices, and the ad that is served. See [Google's Mobile Ads SDK data disclosure](https://developers.google.com/admob/ios/privacy/data-disclosure) and [Google's privacy policy](https://policies.google.com/privacy).
 
-Numbro disables Google's publisher first-party identifier and does not request Apple's App Tracking Transparency permission. Numbro does not operate its own advertising profile or sell personal information. Where Google requires a privacy-options entry point, you can reopen it from Numbro Settings.
+Numbro disables Google's publisher first-party identifier. After you choose Play for the first time, Numbro may ask for Apple's App Tracking Transparency permission so Google can provide more relevant ads and measure advertising performance. Numbro enables personalized ad treatment only when you authorize tracking and when your applicable Google consent choices also allow it.
+
+If you select Not Now, deny tracking, or tracking is restricted or not determined, Numbro requests non-personalized ad treatment. Your choice never blocks gameplay, interstitial navigation, rewarded continues, or rewarded hints. You can review ad personalization from Numbro Settings and change an existing Apple tracking decision in iOS Settings. Where Google requires a privacy-options entry point, you can also reopen Google's consent choices from Numbro Settings.
+
+Numbro does not operate its own advertising profile or sell personal information.
 
 ## Device permissions
 
