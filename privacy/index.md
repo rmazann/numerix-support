@@ -5,7 +5,7 @@ title: Privacy Policy
 
 # Numbro Privacy Policy
 
-Effective: July 22, 2026
+Effective: July 23, 2026
 
 Numbro is designed to work without a Numbro account or a developer-operated server. The app contains optional advertising provided by Google AdMob.
 
@@ -19,6 +19,10 @@ Game Center is an optional Apple service used for authentication, leaderboard di
 
 Single-player gameplay remains available when Game Center is signed out or unavailable.
 
+## In-app purchase
+
+Numbro offers one optional non-consumable purchase, Remove Ads, through Apple's App Store. Apple processes the purchase and maintains the entitlement under your Apple Account. Numbro checks StoreKit's verified current entitlements on the device so it can remove ads and restore a previous purchase. Numbro does not receive or store your payment-card information and does not copy purchase records to a developer-operated server.
+
 ## Advertising and consent
 
 Numbro uses the Google Mobile Ads SDK to show interstitial ads after certain Game Over navigation choices and rewarded ads that can grant a continue or an extra hint. It also uses Google's User Messaging Platform to request and store advertising privacy choices where required.
@@ -28,6 +32,8 @@ Google states that its mobile ads SDK may process information such as IP-address
 Numbro disables Google's publisher first-party identifier. After you choose Play for the first time, Numbro may ask for Apple's App Tracking Transparency permission so Google can provide more relevant ads and measure advertising performance. Numbro enables personalized ad treatment only when you authorize tracking and when your applicable Google consent choices also allow it.
 
 If you select Not Now, deny tracking, or tracking is restricted or not determined, Numbro requests non-personalized ad treatment. Your choice never blocks gameplay, interstitial navigation, rewarded continues, or rewarded hints. You can review ad personalization from Numbro Settings and change an existing Apple tracking decision in iOS Settings. Where Google requires a privacy-options entry point, you can also reopen Google's consent choices from Numbro Settings.
+
+When StoreKit confirms an active Remove Ads entitlement, Numbro suppresses ad requests. Optional continue and hint rewards remain available without presenting an ad.
 
 Numbro does not operate its own advertising profile or sell personal information.
 
