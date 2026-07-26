@@ -41,9 +41,14 @@ Numbro does not operate its own advertising profile or sell personal information
 
 Numbro does not request access to your camera, microphone, precise location, contacts, photos, calendar, or health data.
 
-## Support requests
+## Support and ad reports
 
-If you voluntarily open a support issue, GitHub processes the information you submit and the issue may be public. Do not include passwords, authentication codes, or other sensitive information. You can edit or delete your own GitHub content subject to GitHub's policies.
+If you voluntarily open a support issue or report an inappropriate ad, GitHub
+processes the information you submit and the issue is public. Do not include
+advertising or device identifiers, contact details, passwords, authentication
+codes, or other personal or sensitive information. Redact sensitive content
+from screenshots before attaching them. You can edit or delete your own GitHub
+content subject to GitHub's policies.
 
 ## Changes and contact
 
